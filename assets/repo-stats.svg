@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370"
+     font-family="Consolas, 'Liberation Mono', monospace" font-size="24" fill="#edf4ff">
+  <title>Hsuant's public projects, excluding forks</title>
+  <defs>
+    <pattern id="gaps" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path fill="#060d21" d="M16 0h4v20h-4z"/>
+    </pattern>
+  </defs>
+  <path fill="#060d21" d="M0 0h880v370H0z"/>
+  <path fill="#102344" d="M0 0h880v96H0z"/>
+  <g shape-rendering="crispEdges">
+    <g transform="translate(36 24) scale(4)">
+      <path fill="#54cdff" d="M1 0h9v9H2v1h8v2H1v-1H0V1h1z"/>
+      <path fill="#102344" d="M2 1h7v7H2zM4 9h3v4H4z"/>
+      <path fill="#54cdff" d="M3 3h1v1H3zm0 2h1v1H3zm1 4h3v3H6v-1H5v1H4z"/>
+    </g>
+    <g transform="translate(333 24) scale(4)">
+      <path fill="#ffcc59" d="M5 0h2v2h1v2h4v2h-1v1h-1v1H9v2h1v2H8v-1H7v-1H5v1H4v1H2v-2h1V8H2V7H1V6H0V4h4V2h1z"/>
+      <path fill="#fff3b0" d="M2 5h3V4h1v2H2z"/>
+    </g>
+    <path fill="#ff65b4" transform="translate(632 24) scale(4)" fill-rule="evenodd"
+      d="M0 0h4v4H3v1h6V4H8V0h4v4h-1v3H7v1h1v4H4V8h1V7H1V4H0zM1 1v2h2V1zm8 0v2h2V1zM5 9v2h2V9z"/>
+  </g>
+  <g font-weight="bold" font-size="30">
+    <text x="96" y="58">15 repos</text>
+    <text x="400" y="58">85 stars</text>
+    <text x="696" y="58">16 forks</text>
+  </g>
+  <g fill="#a4badd" font-size="21">
+    <text x="32" y="135">Most starred projects</text>
+    <text x="848" y="135" text-anchor="end">Stars</text>
+  </g>
+  <g transform="translate(0 155)">
+    <title>LifeLens · 44 stars</title>
+    <text x="32" y="20">LifeLens</text>
+    <path fill="#1a3052" d="M260 0h496v22H260z"/>
+    <rect x="260" width="496" height="22" fill="#ffcc59"/>
+    <path fill="url(#gaps)" d="M260 0h496v22H260z"/>
+    <text x="848" y="20" text-anchor="end" font-weight="bold" fill="#ffcc59">44</text>
+  </g>
+  <g transform="translate(0 197)">
+    <title>TaiChu · 18 stars</title>
+    <text x="32" y="20">TaiChu</text>
+    <path fill="#1a3052" d="M260 0h496v22H260z"/>
+    <rect x="260" width="203" height="22" fill="#ff65b4"/>
+    <path fill="url(#gaps)" d="M260 0h496v22H260z"/>
+    <text x="848" y="20" text-anchor="end" font-weight="bold" fill="#ff65b4">18</text>
+  </g>
+  <g transform="translate(0 239)">
+    <title>VulnScope · 7 stars</title>
+    <text x="32" y="20">VulnScope</text>
+    <path fill="#1a3052" d="M260 0h496v22H260z"/>
+    <rect x="260" width="79" height="22" fill="#54cdff"/>
+    <path fill="url(#gaps)" d="M260 0h496v22H260z"/>
+    <text x="848" y="20" text-anchor="end" font-weight="bold" fill="#54cdff">7</text>
+  </g>
+  <g transform="translate(0 281)">
+    <title>ML_Study · 6 stars</title>
+    <text x="32" y="20">ML_Study</text>
+    <path fill="#1a3052" d="M260 0h496v22H260z"/>
+    <rect x="260" width="68" height="22" fill="#54ebc4"/>
+    <path fill="url(#gaps)" d="M260 0h496v22H260z"/>
+    <text x="848" y="20" text-anchor="end" font-weight="bold" fill="#54ebc4">6</text>
+  </g>
+  <g transform="translate(0 323)">
+    <title>Hsuant · 4 stars</title>
+    <text x="32" y="20">Hsuant</text>
+    <path fill="#1a3052" d="M260 0h496v22H260z"/>
+    <rect x="260" width="45" height="22" fill="#b697ff"/>
+    <path fill="url(#gaps)" d="M260 0h496v22H260z"/>
+    <text x="848" y="20" text-anchor="end" font-weight="bold" fill="#b697ff">4</text>
+  </g>
+</svg>
